@@ -2,5 +2,8 @@
 name = "effs"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+authors = ["Swarnim Arun <swarnimarun11@gmail.com>"]
+description = "Effects based minimal std lib alternative"
 
 [dependencies]
